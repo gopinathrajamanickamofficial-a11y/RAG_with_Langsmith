@@ -1,8 +1,8 @@
-# 🤖 RAG PDF Chatbot
+## 🤖 RAG PDF Chatbot
 
-A Retrieval-Augmented Generation (RAG) chatbot that enables users to ask natural-language questions about multiple PDF documents. The application retrieves relevant document content using a local FAISS vector database and generates context-grounded answers using OpenAI's GPT-4o-mini model.
+**** A Retrieval-Augmented Generation (RAG) chatbot that enables users to ask natural-language questions about multiple PDF documents. The application retrieves relevant document content using a local FAISS vector database and generates context-grounded answers using OpenAI's GPT-4o-mini model.
 
-The application uses LangChain for RAG components, Hugging Face for local embeddings, Streamlit for the chatbot interface, and LangSmith for tracing and observability.
+**** The application uses LangChain for RAG components, Hugging Face for local embeddings, Streamlit for the chatbot interface, and LangSmith for tracing and observability.
 
 ## 1. Problem Statement
 
